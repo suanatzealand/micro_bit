@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "bash: compile and run unit tests",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/1_compileAndRun.bash"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "bat: compile and run unit tests",
+      "type": "shell",
+      "command": "${workspaceFolder}\\2_compileAndRun.bat",
+      "args": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+      {
+      "label": "bat: run python",
+      "type": "shell",
+      "command": "python ${workspaceFolder}\\src\\main.py",
+      "args": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
